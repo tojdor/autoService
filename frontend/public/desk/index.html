@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Автосервис · Мастерская</title>
+<link rel="stylesheet" href="desk.css">
+<body>
+<section id="login">
+ <form id="auth">
+ <div class="brand"><i>А</i> Автосервис</div>
+ <h1>Рабочий кабинет</h1>
+ <p>Войдите под своей учётной записью сотрудника</p>
+ <label>Электронная почта<input type="email" name="email" required autocomplete="username"></label>
+ <label>Пароль<input type="password" name="password" required autocomplete="current-password"></label>
+ <button class="primary">Войти</button>
+ </form>
+</section>
+<section id="workspace" hidden>
+ <aside><div class="brand"><i>А</i> Автосервис</div><nav></nav>
+ <footer><strong id="person"></strong><p id="role"></p><button id="leave">Выйти</button></footer></aside>
+ <main><header><h1 id="title"></h1><button id="reload">Обновить</button></header>
+ <div class="row"><input id="find" type="search" placeholder="Поиск по списку" aria-label="Поиск"><span id="counter"></span><div id="create"></div></div>
+ <div class="split"><div id="list"></div><article></article></div></main>
+</section>
+<dialog><form id="edit"><h2></h2><div id="fields"></div><p role="alert"></p>
+<div class="row"><button id="cancel" type="button">Отмена</button><button class="primary">Подтвердить</button></div></form></dialog>
+<div id="notice" role="status" hidden></div>
+<script src="desk.js"></script></body></html>

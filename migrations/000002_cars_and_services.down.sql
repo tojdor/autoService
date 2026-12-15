@@ -1,0 +1,6 @@
+BEGIN;
+
+DROP TABLE services;
+DROP TABLE cars;
+
+COMMIT;
